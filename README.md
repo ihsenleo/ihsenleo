@@ -1,36 +1,52 @@
-# Ihsene-Houari
+# Ihsene Houari
 <h1 align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=160&section=header&text=Ihsene%20Houari&fontColor=5ad4ff&fontSize=50" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=170&section=header&text=Ihsene%20Houari&fontColor=5ad4ff&fontSize=52" />
 </h1>
 
-I'm Ihsene Houari, a 4th-year Computer Science engineering student.
+Hi 👋 I'm Ihsene Houari, a 21-year-old 4th-year Computer Science engineering student.
 
-💡 *"Your quote here."*
-
----
-
-<!-- The big background-style picture: upload any image/gif to the repo, then: -->
-<img src="your-image.gif" width="100%" />
+💡 *"Turning ideas into real, working software."*
 
 ---
 
 ## 📫 Connect with Me
+
 <p align="center">
   <a href="mailto:ihsenhouari345@gmail.com"><img src="https://img.shields.io/badge/GMAIL-0b1a1f?style=for-the-badge&logo=gmail&logoColor=5ad4ff" /></a>
-  <a href="https://linkedin.com/in/YOUR-LINK"><img src="https://img.shields.io/badge/LINKEDIN-0b1a1f?style=for-the-badge&logo=linkedin&logoColor=5ad4ff" /></a>
-  <a href="https://instagram.com/YOUR-LINK"><img src="https://img.shields.io/badge/INSTAGRAM-0b1a1f?style=for-the-badge&logo=instagram&logoColor=5ad4ff" /></a>
+  <a href="https://www.instagram.com/ihsene_houari/"><img src="https://img.shields.io/badge/INSTAGRAM-0b1a1f?style=for-the-badge&logo=instagram&logoColor=5ad4ff" /></a>
 </p>
+
+---
 
 ## 🧠 Skills
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,java,py,js,html,css,react" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,alpinejs,tailwind,mysql,postgres,figma" />
 </p>
+
+---
 
 ## ⚙️ Tools
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,git,github,linux" />
+  <img src="https://skillicons.dev/icons?i=vscode,git,github" />
 </p>
 
+---
+
+## 🚀 Projects
+
+- ✈️ **Yomia Flight**: a mobile flight booking app to search flights, manage trips, and handle tickets and profile.
+- 🌦️ **Weather App**: a weather app showing real-time conditions and forecasts for any city.
+
+---
+
 ## 📊 GitHub Statistics
-<img src="https://streak-stats.demolab.com/?user=YOUR-USERNAME&theme=dark" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=dark" />
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=ihsenleo&theme=dark&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ihsenleo&layout=compact&theme=dark&hide_border=true" />
+</p>
